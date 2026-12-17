@@ -1,0 +1,12 @@
+{
+  "name": "tokinaizer-lite",
+  "version": "1.0.0",
+  "description": "Tokinaizer Lite shortens instructions, pasted context, and the allowed length of an answer. Free subset of Tokinaizer. No network calls and no credentials.",
+  "author": {
+    "name": "Yurii Kolipov"
+  },
+  "license": "MIT",
+  "keywords": ["tokinaizer", "tokinaizer lite"],
+  "homepage": "https://github.com/kiitcarter-s/tokinaizer-lite",
+  "repository": "https://github.com/kiitcarter-s/tokinaizer-lite"
+}
